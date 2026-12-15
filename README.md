@@ -25,3 +25,34 @@ java -cp out university.Main
 
 ## Примечание по модели
 Класс `University` включён для отражения текстового требования о составе университета, хотя на приложенной в условии диаграмме классов он отдельно не показан. Число сотрудников рассчитывается по зарегистрированным сотрудникам.
+
+# University Information System
+
+## Описание проекта
+Информационная система университета, реализованная на Java. Проект включает модель предметной области (Visual Paradigm) и исходный код классов: `Employee`, `Faculty`, `Institute`, `ResearchAssociate`, `Lecturer`, `Course`, `Project`, `Participation`, `AdministrativeEmployee`.
+
+## Диаграммы и модели
+
+### Диаграмма классов (Class Diagram)
+Основная структура классов, их атрибутов, методов и связей (наследование, ассоциации, агрегация).
+![Class Diagram](images/Diagram.png)
+
+### Диаграмма активностей (Activity Diagram)
+Описывает бизнес-процесс взаимодействия сотрудников и студентов с системой.
+![Activity Diagram](images/Activtiy.png)
+
+### Диаграмма последовательности (Sequence Diagram)
+Показывает порядок обмена сообщениями между объектами во времени.
+![Sequence Diagram](images/Sequence.png)
+
+### Диаграмма состояний (State Machine Diagram)
+Отражает жизненный цикл и состояния ключевого объекта системы.
+![State Machine](images/State%20Machine.png)
+
+### Диаграмма прецедентов (Use Case Diagram)
+Функциональные требования: какие роли и какие действия доступны в системе.
+![Use Case Diagram](images/Use%20Case.png)
+
+### Работа в IDE (Model IDE work)
+Скриншот среды разработки с открытым проектом и структурой файлов.
+![Model IDE Work](images/Model%20IDE%20work.png)
